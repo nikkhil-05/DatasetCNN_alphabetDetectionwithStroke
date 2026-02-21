@@ -1,0 +1,83 @@
+# ============================
+# Python
+# ============================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+backend-env/
+tf-train/
+venv/
+env/
+.venv/
+gpu_setup/
+
+# Pytest / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============================
+# Dataset & Training Data
+# ============================
+
+backend/dataset/
+backend/data/user_samples/
+
+# ============================
+# FastAPI / Logs
+# ============================
+
+*.log
+*.sqlite3
+
+# ============================
+# Frontend (React / Vite / Next etc.)
+# ============================
+
+node_modules/
+dist/
+build/
+.next/
+.cache/
+
+# ============================
+# Environment Variables
+# ============================
+
+.env
+.env.local
+.env.development
+.env.production
+
+# ============================
+# OS / System Files
+# ============================
+
+.DS_Store
+Thumbs.db
+
+# ============================
+# IDE / Editor
+# ============================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================
+# Jupyter
+# ============================
+
+.ipynb_checkpoints/
+
+# ============================
+# Temporary Files
+# ============================
+
+*.tmp
+*.bak
+*.old
